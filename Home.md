@@ -1,4 +1,4 @@
 Welcome to the SoftwareFoundations wiki!
 
 This is a group that meets weekly to study the text book "Software foundations Volume 1: Logical Foundations" by Benjamin C. Pierce et al. that deals with the interactive prove assistant Coq: https://coq.inria.fr/ 
-The book is available as a free online version here: https://softwarefoundations.cis.upenn.edu/current/index.html
+The book is available as a free online version here: https://softwarefoundations.cis.upenn.edu/current/index.html The IDE we use can be downloaded here: https://github.com/coq/coq/releases/tag/V8.9.0
